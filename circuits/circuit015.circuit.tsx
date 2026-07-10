@@ -1,60 +1,54 @@
-import { sel } from "tscircuit";
-/**
- * Quad RC low-pass filter bank with a 1x12 header.
- *
- * What the board does:
- * - Filters four independent signals with identical RC networks.
- * - Exposes IN/OUT/GND for each channel on a single header.
- */
-export default () => (<board routingDisabled width="35mm" height="32mm">
-    <pinheader name="J1" pinCount={12} pitch="2.54mm" pcbX={-14} pcbY={0} pcbRotation={90} connections={{
-        pin1: sel.net().IN1,
-        pin2: sel.net().OUT1,
-        pin3: sel.net.GND,
-        pin4: sel.net().IN2,
-        pin5: sel.net().OUT2,
-        pin6: sel.net.GND,
-        pin7: sel.net().IN3,
-        pin8: sel.net().OUT3,
-        pin9: sel.net.GND,
-        pin10: sel.net().IN4,
-        pin11: sel.net().OUT4,
-        pin12: sel.net.GND,
+/** QRE1113 reflectance sensor breakout with 3-pin header and bias resistors. */
+import { sel } from "@tscircuit/core";
+export const JP1_FOOTPRINT = (<footprint>
+    <smtpad portHints={["pin1"]} pcbX="-2.54mm" pcbY="5mm" width="1mm" height="3mm" shape="rect"/>
+    <smtpad portHints={["pin2"]} pcbX="0mm" pcbY="5mm" width="1mm" height="3mm" shape="rect"/>
+    <smtpad portHints={["pin3"]} pcbX="2.54mm" pcbY="5mm" width="1mm" height="3mm" shape="rect"/>
+  </footprint>);
+export const U1_FOOTPRINT = (<footprint>
+    <smtpad portHints={["pin1"]} pcbX="-2.1082mm" pcbY="-0.889mm" width="1.2192mm" height="0.5334mm" shape="rect"/>
+    <smtpad portHints={["pin2"]} pcbX="2.1082mm" pcbY="-0.889mm" width="1.2192mm" height="0.5334mm" shape="rect"/>
+    <smtpad portHints={["pin3"]} pcbX="2.1082mm" pcbY="0.889mm" width="1.2192mm" height="0.5334mm" shape="rect"/>
+    <smtpad portHints={["pin4"]} pcbX="-2.1082mm" pcbY="0.889mm" width="1.2192mm" height="0.5334mm" shape="rect"/>
+  </footprint>);
+export default () => (<board routingDisabled width="7.62mm" height="13.97mm">
+    <pinheader gender="female" footprint="pinrow3_p2.54_id1.016_od1.8796_nosquareplating_pinlabeltextalignright_pinlabelorthogonal" pinCount={3} name="JP1" schPinArrangement={{
+        rightSide: {
+            direction: "bottom-to-top",
+            pins: [1, 2, 3],
+        },
+    }} pcbY={-5.715} layer="bottom" schFacingDirection="left" pcbPinLabels={{ pin1: "VCC", pin2: "OUT", pin3: "GND" }}/>
+    <netlabel net="VCC" anchorSide="bottom" connection="JP1.pin1" schX={-0.9} schY={0.5}/>
+    <netlabel net="GND" anchorSide="top" connection="JP1.pin3" schX={-0.9} schY={-0.5}/>
+    <resistor name="R2" resistance="10k" footprint="0603" schRotation={90} schX={-2.7} schY={1} pcbX={-1.524} pcbY={-3.175} connections={{
+        pin1: sel.JP1.pin2,
+        pin2: sel.net.VCC,
+    }} pcbRotation={180}/>
+    <resistor name="R1" resistance="100" footprint="0603" schRotation={90} schX={-3.7} schY={1} pcbX={1.524} pcbY={-3.175} pcbRotation={180} connections={{
+        pin2: sel.net.VCC,
     }}/>
-
-    <resistor name="R1" resistance="4.7k" footprint="0603" pcbX={0} pcbY={8} connections={{
-        pin1: sel.net().IN1,
-        pin2: sel.net().OUT1,
-    }}/>
-    <capacitor name="C1" capacitance="100nF" footprint="0603" pcbX={7} pcbY={8} connections={{
-        pin1: sel.net().OUT1,
+    <chip name="U1" manufacturerPartNumber="QRE1113:1" footprint={U1_FOOTPRINT} schPinArrangement={{
+        topSide: {
+            direction: "left-to-right",
+            pins: [1, 3],
+        },
+        bottomSide: {
+            direction: "left-to-right",
+            pins: [2, 4],
+        },
+    }} pcbY={-0.635} pcbRotation={180} schPinStyle={{
+        pin1: {
+            rightMargin: 0.4,
+        },
+        pin2: {
+            rightMargin: 0.4,
+        },
+    }} schX={-3} schY={-1.3} connections={{
+        pin1: sel.R1.pin1,
         pin2: sel.net.GND,
+        pin3: sel.R2.pin1,
+        pin4: sel.net.GND,
     }}/>
-
-    <resistor name="R2" resistance="4.7k" footprint="0603" pcbX={0} pcbY={3} connections={{
-        pin1: sel.net().IN2,
-        pin2: sel.net().OUT2,
-    }}/>
-    <capacitor name="C2" capacitance="100nF" footprint="0603" pcbX={7} pcbY={3} connections={{
-        pin1: sel.net().OUT2,
-        pin2: sel.net.GND,
-    }}/>
-
-    <resistor name="R3" resistance="4.7k" footprint="0603" pcbX={0} pcbY={-3} connections={{
-        pin1: sel.net().IN3,
-        pin2: sel.net().OUT3,
-    }}/>
-    <capacitor name="C3" capacitance="100nF" footprint="0603" pcbX={7} pcbY={-3} connections={{
-        pin1: sel.net().OUT3,
-        pin2: sel.net.GND,
-    }}/>
-
-    <resistor name="R4" resistance="4.7k" footprint="0603" pcbX={0} pcbY={-8} connections={{
-        pin1: sel.net().IN4,
-        pin2: sel.net().OUT4,
-    }}/>
-    <capacitor name="C4" capacitance="100nF" footprint="0603" pcbX={7} pcbY={-8} connections={{
-        pin1: sel.net().OUT4,
-        pin2: sel.net.GND,
-    }}/>
+    <schematictext text="OUT" color="gray" fontSize={0.2} schX={-2} schY={0.2}/>
+    <hole diameter="3.32mm" pcbY={4.445}/>
   </board>);

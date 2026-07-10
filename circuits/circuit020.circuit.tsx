@@ -1,63 +1,102 @@
-/** QRE1113 analog line sensor breakout with labeled silkscreen and 3-pin header. */
-import { sel } from "@tscircuit/core";
-export const JP1_FOOTPRINT = (<footprint>
-    <smtpad portHints={["pin3"]} pcbX="-2.54mm" pcbY="5mm" width="1mm" height="3mm" shape="rect"/>
-    <smtpad portHints={["pin2"]} pcbX="0mm" pcbY="5mm" width="1mm" height="3mm" shape="rect"/>
-    <smtpad portHints={["pin1"]} pcbX="2.54mm" pcbY="5mm" width="1mm" height="3mm" shape="rect"/>
-  </footprint>);
-export const U1_FOOTPRINT = (<footprint>
-    <smtpad portHints={["pin1"]} pcbX="-1.8mm" pcbY="-0.9mm" width="1.2mm" height="0.6mm" shape="rect"/>
-    <smtpad portHints={["pin2"]} pcbX="1.8mm" pcbY="-0.9mm" width="1.2mm" height="0.6mm" shape="rect"/>
-    <smtpad portHints={["pin3"]} pcbX="1.8mm" pcbY="0.9mm" width="1.2mm" height="0.6mm" shape="rect"/>
-    <smtpad portHints={["pin4"]} pcbX="-1.8mm" pcbY="0.9mm" width="1.2mm" height="0.6mm" shape="rect"/>
-  </footprint>);
-export const R_FOOTPRINT = (<footprint>
-    <smtpad portHints={["pin1"]} pcbX="-0.65mm" pcbY="0mm" width="0.7mm" height="0.9mm" shape="rect"/>
-    <smtpad portHints={["pin2"]} pcbX="0.65mm" pcbY="0mm" width="0.7mm" height="0.9mm" shape="rect"/>
-  </footprint>);
-export default () => (<board routingDisabled width="7.62mm" height="24.13mm">
-    <pinheader gender="female" footprint={JP1_FOOTPRINT} pinCount={3} name="JP1" schPinArrangement={{
-        rightSide: {
-            direction: "bottom-to-top",
-            pins: [1, 2, 3],
-        },
-    }} connections={{
-        pin3: sel.R2.pin1,
-    }} pcbY={-0.97} pcbRotation={180} layer="bottom"/>
-    <silkscreentext text="GND" fontSize={1} pcbY={-3} pcbX={2.4} pcbRotation={90}/>
-    <silkscreentext text="VCC" fontSize={1} pcbY={-3} pcbX={-0.1} pcbRotation={90}/>
-    <silkscreentext text="OUT" fontSize={1} pcbY={-3} pcbX={-2.6} pcbRotation={90}/>
-    <silkscreentext text="OUT" fontSize={1} pcbY={-3} pcbX={2.4} pcbRotation={90} layer="bottom"/>
-    <silkscreentext text="VCC" fontSize={1} pcbY={-3} pcbX={-0.1} pcbRotation={90} layer="bottom"/>
-    <silkscreentext text="GND" fontSize={1} pcbY={-3} pcbX={-2.6} pcbRotation={90} layer="bottom"/>
-    <netlabel net="GND" anchorSide="top" connectsTo={["JP1.pin1", "U1.pin4", "U1.pin2"]} schX={1} schY={-1.5}/>
-    <netlabel net="V5" anchorSide="bottom" connectsTo={["JP1.pin2", "R2.pin2", "R1.pin2"]} schX={1} schY={1.7}/>
-    <resistor name="R2" resistance="10k" schRotation={90} schX={2.3} schY={1} footprint={R_FOOTPRINT} pcbX={-1.27} pcbY={5.715} pcbRotation={270}/>
-    <resistor name="R1" resistance="10k" schRotation={90} schX={3.3} schY={1} footprint={R_FOOTPRINT} pcbX={1.27} pcbY={5.715} pcbRotation={270}/>
-
-    <chip name="U1" manufacturerPartNumber="QRE1113" schPinArrangement={{
-        topSide: {
-            direction: "left-to-right",
-            pins: [3, 1],
-        },
-        bottomSide: {
-            direction: "left-to-right",
-            pins: [4, 2],
-        },
-    }} pcbRotation={180} schPinStyle={{
-        pin1: {
-            leftMargin: 0.4,
-        },
-        pin2: {
-            leftMargin: 0.4,
-        },
-    }} connections={{
-        pin1: sel.R1.pin1,
-        pin3: sel.R2.pin1,
-    }} footprint={U1_FOOTPRINT} schX={2.6} schY={-0.74} pcbY={9.525}/>
-    <hole diameter="3.302mm" pcbY={0.635}/>
-    <silkscreentext text="QRE1113" fontSize={1} pcbY={-8}/>
-    <silkscreentext text="Analog" fontSize={1} pcbY={-9}/>
-    <silkscreentext text="line" fontSize={1} pcbY={-10}/>
-    <silkscreentext text="sensor" fontSize={1} pcbY={-11}/>
+export default () => (<board routingDisabled width="50.00mm" height="50.00mm">
+    <resistor name="resistor-1" footprint="0603" pcbX={13.0} pcbY={22.0} pcbRotation={0.0} layer="top" connections={{
+        pin2: "net.N6",
+        pin1: "net.N17",
+    }} resistance="1k"/>
+    <resistor name="resistor-2" footprint="0402" pcbX={11.0} pcbY={10.0} pcbRotation={0.0} layer="bottom" connections={{
+        pin1: "net.N5",
+        pin2: "net.N20",
+    }} resistance="1k"/>
+    <resistor name="resistor-3" footprint="0603" pcbX={-13.0} pcbY={10.0} pcbRotation={0.0} layer="top" connections={{
+        pin2: "net.N12",
+        pin1: "net.N15",
+    }} resistance="1k"/>
+    <capacitor name="capacitor-1" footprint="0603" pcbX={-17.0} pcbY={0.0} pcbRotation={0.0} layer="top" connections={{
+        pin2: "net.N9",
+        pin1: "net.N10",
+    }} capacitance="0.1uF"/>
+    <capacitor name="capacitor-2" footprint="0402" pcbX={10.0} pcbY={14.0} pcbRotation={0.0} layer="top" connections={{
+        pin1: "net.N4",
+        pin2: "net.N9",
+    }} capacitance="0.1uF"/>
+    <capacitor name="capacitor-3" footprint="0805" pcbX={-21.0} pcbY={-19.0} pcbRotation={0.0} layer="top" connections={{
+        pin1: "net.N5",
+        pin2: "net.N19",
+    }} capacitance="0.1uF"/>
+    <inductor name="inductor-1" footprint="0603" pcbX={-6.0} pcbY={-12.0} pcbRotation={0.0} layer="top" connections={{
+        pin2: "net.N7",
+        pin1: "net.N9",
+    }} inductance="10uH"/>
+    <inductor name="inductor-2" footprint="0603" pcbX={-20.0} pcbY={12.0} pcbRotation={90.0} layer="top" connections={{
+        pin1: "net.N11",
+        pin2: "net.N18",
+    }} inductance="10uH"/>
+    <inductor name="inductor-3" footprint="0402" pcbX={4.0} pcbY={-14.0} pcbRotation={0.0} layer="top" connections={{
+        pin2: "net.N1",
+        pin1: "net.N9",
+    }} inductance="10uH"/>
+    <inductor name="inductor-4" footprint="0603" pcbX={20.0} pcbY={14.0} pcbRotation={0.0} layer="top" connections={{
+        pin1: "net.N3",
+        pin2: "net.N16",
+    }} inductance="10uH"/>
+    <inductor name="inductor-5" footprint="0603" pcbX={2.0} pcbY={-14.0} pcbRotation={90.0} layer="bottom" connections={{
+        pin2: "net.N1",
+        pin1: "net.N18",
+    }} inductance="10uH"/>
+    <inductor name="inductor-6" footprint="0402" pcbX={10.0} pcbY={10.0} pcbRotation={90.0} layer="top" connections={{
+        pin2: "net.N5",
+        pin1: "net.N7",
+    }} inductance="10uH"/>
+    <diode name="diode-1" footprint="sod123" pcbX={-11.0} pcbY={3.0} pcbRotation={0.0} layer="top" connections={{
+        pin1: "net.N12",
+        pin2: "net.N19",
+    }}/>
+    <diode name="diode-2" footprint="sod323" pcbX={-14.0} pcbY={16.0} pcbRotation={0.0} layer="top" connections={{
+        pin2: "net.N2",
+        pin1: "net.N20",
+    }}/>
+    <diode name="diode-3" footprint="sod323" pcbX={17.0} pcbY={-5.0} pcbRotation={45.0} layer="top" connections={{
+        pin1: "net.N4",
+        pin2: "net.N7",
+    }}/>
+    <transistor name="transistor-1" footprint="SOT-223" pcbX={14.0} pcbY={-14.0} pcbRotation={45.0} layer="top" connections={{
+        pin1: "net.N1",
+        pin3: "net.N14",
+        pin2: "net.N14",
+    }} type="jfet"/>
+    <transistor name="transistor-2" footprint="SOT-223" pcbX={-20.0} pcbY={-10.0} pcbRotation={0.0} layer="bottom" connections={{
+        pin1: "net.N1",
+        pin3: "net.N10",
+        pin2: "net.N11",
+    }} type="mosfet"/>
+    <transistor name="transistor-3" footprint="SOT-223" pcbX={2.0} pcbY={-22.0} pcbRotation={0.0} layer="top" connections={{
+        pin1: "net.N8",
+        pin3: "net.N16",
+        pin2: "net.N19",
+    }} type="jfet"/>
+    <transistor name="transistor-4" footprint="SOT-223" pcbX={-14.0} pcbY={-12.0} pcbRotation={45.0} layer="top" connections={{
+        pin1: "net.N12",
+        pin2: "net.N13",
+        pin3: "net.N14",
+    }} type="mosfet"/>
+    <pinheader name="pinhead-1" footprint="pinrow6" pcbX={8.0} pcbY={4.0} pcbRotation={0.0} layer="top" connections={{
+        pin1: "net.N4",
+        pin6: "net.N6",
+        pin5: "net.N7",
+        pin4: "net.N8",
+        pin2: "net.N16",
+        pin3: "net.N17",
+    }} pinCount={6} pitch="2.54mm"/>
+    <pinheader name="pinhead-2" footprint="pinrow2" pcbX={8.0} pcbY={-6.0} pcbRotation={15.0} layer="top" connections={{
+        pin1: "net.N13",
+        pin2: "net.N20",
+    }} pinCount={2} pitch="2.54mm"/>
+    <pinheader name="pinhead-3" footprint="pinrow6" pcbX={2.0} pcbY={18.0} pcbRotation={0.0} layer="top" connections={{
+        pin6: "net.N2",
+        pin3: "net.N3",
+        pin5: "net.N4",
+        pin1: "net.N12",
+        pin4: "net.N14",
+        pin2: "net.N15",
+    }} pinCount={6} pitch="2.54mm"/>
   </board>);

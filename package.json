@@ -15,6 +15,7 @@
     "snapshot": "tsci snapshot",
     "snapshot:update": "tsci snapshot --update",
     "collect": "bun scripts/collect-45-degree-traces.tsx",
+    "renumber": "bun scripts/renumber-circuits.ts",
     "cosmos": "cosmos",
     "start": "tsci dev",
     "typecheck": "tsc --noEmit"

@@ -1,54 +1,95 @@
-/** QRE1113 reflectance sensor breakout with 3-pin header and bias resistors. */
-import { sel } from "@tscircuit/core";
-export const JP1_FOOTPRINT = (<footprint>
-    <smtpad portHints={["pin1"]} pcbX="-2.54mm" pcbY="5mm" width="1mm" height="3mm" shape="rect"/>
-    <smtpad portHints={["pin2"]} pcbX="0mm" pcbY="5mm" width="1mm" height="3mm" shape="rect"/>
-    <smtpad portHints={["pin3"]} pcbX="2.54mm" pcbY="5mm" width="1mm" height="3mm" shape="rect"/>
-  </footprint>);
-export const U1_FOOTPRINT = (<footprint>
-    <smtpad portHints={["pin1"]} pcbX="-2.1082mm" pcbY="-0.889mm" width="1.2192mm" height="0.5334mm" shape="rect"/>
-    <smtpad portHints={["pin2"]} pcbX="2.1082mm" pcbY="-0.889mm" width="1.2192mm" height="0.5334mm" shape="rect"/>
-    <smtpad portHints={["pin3"]} pcbX="2.1082mm" pcbY="0.889mm" width="1.2192mm" height="0.5334mm" shape="rect"/>
-    <smtpad portHints={["pin4"]} pcbX="-2.1082mm" pcbY="0.889mm" width="1.2192mm" height="0.5334mm" shape="rect"/>
-  </footprint>);
-export default () => (<board routingDisabled width="7.62mm" height="13.97mm">
-    <pinheader gender="female" footprint="pinrow3_p2.54_id1.016_od1.8796_nosquareplating_pinlabeltextalignright_pinlabelorthogonal" pinCount={3} name="JP1" schPinArrangement={{
-        rightSide: {
-            direction: "bottom-to-top",
-            pins: [1, 2, 3],
-        },
-    }} pcbY={-5.715} layer="bottom" schFacingDirection="left" pcbPinLabels={{ pin1: "VCC", pin2: "OUT", pin3: "GND" }}/>
-    <netlabel net="VCC" anchorSide="bottom" connection="JP1.pin1" schX={-0.9} schY={0.5}/>
-    <netlabel net="GND" anchorSide="top" connection="JP1.pin3" schX={-0.9} schY={-0.5}/>
-    <resistor name="R2" resistance="10k" footprint="0603" schRotation={90} schX={-2.7} schY={1} pcbX={-1.524} pcbY={-3.175} connections={{
-        pin1: sel.JP1.pin2,
-        pin2: sel.net.VCC,
-    }} pcbRotation={180}/>
-    <resistor name="R1" resistance="100" footprint="0603" schRotation={90} schX={-3.7} schY={1} pcbX={1.524} pcbY={-3.175} pcbRotation={180} connections={{
-        pin2: sel.net.VCC,
+export default () => (<board routingDisabled width="25.00mm" height="44.00mm">
+    <resistor name="resistor-1" footprint="0603" pcbX={1.5} pcbY={17.0} pcbRotation={0.0} layer="top" connections={{
+        pin2: "net.N4",
+        pin1: "net.N5",
+    }} resistance="1k"/>
+    <resistor name="resistor-2" footprint="0603" pcbX={-6.5} pcbY={19.0} pcbRotation={0.0} layer="bottom" connections={{
+        pin2: "net.N13",
+        pin1: "net.N19",
+    }} resistance="1k"/>
+    <resistor name="resistor-3" footprint="0603" pcbX={-4.5} pcbY={9.0} pcbRotation={0.0} layer="top" connections={{
+        pin2: "net.N3",
+        pin1: "net.N8",
+    }} resistance="1k"/>
+    <resistor name="resistor-4" footprint="0402" pcbX={-8.5} pcbY={-2.0} pcbRotation={45.0} layer="bottom" connections={{
+        pin1: "net.N5",
+        pin2: "net.N7",
+    }} resistance="1k"/>
+    <resistor name="resistor-5" footprint="0805" pcbX={8.5} pcbY={2.0} pcbRotation={0.0} layer="top" connections={{
+        pin2: "net.N9",
+        pin1: "net.N19",
+    }} resistance="1k"/>
+    <capacitor name="capacitor-1" footprint="0805" pcbX={-7.5} pcbY={5.0} pcbRotation={0.0} layer="top" connections={{
+        pin2: "net.N9",
+        pin1: "net.N10",
+    }} capacitance="0.1uF"/>
+    <capacitor name="capacitor-2" footprint="0603" pcbX={-0.5} pcbY={14.0} pcbRotation={0.0} layer="bottom" connections={{
+        pin2: "net.N16",
+        pin1: "net.N19",
+    }} capacitance="0.1uF"/>
+    <inductor name="inductor-1" footprint="0402" pcbX={-7.5} pcbY={-9.0} pcbRotation={0.0} layer="top" connections={{
+        pin2: "net.N6",
+        pin1: "net.N16",
+    }} inductance="10uH"/>
+    <inductor name="inductor-2" footprint="0805" pcbX={6.5} pcbY={15.0} pcbRotation={90.0} layer="bottom" connections={{
+        pin1: "net.N1",
+        pin2: "net.N8",
+    }} inductance="10uH"/>
+    <inductor name="inductor-3" footprint="0402" pcbX={0.5} pcbY={11.0} pcbRotation={0.0} layer="top" connections={{
+        pin2: "net.N6",
+        pin1: "net.N12",
+    }} inductance="10uH"/>
+    <inductor name="inductor-4" footprint="0402" pcbX={-3.5} pcbY={-1.0} pcbRotation={0.0} layer="top" connections={{
+        pin1: "net.N12",
+        pin2: "net.N15",
+    }} inductance="10uH"/>
+    <diode name="diode-1" footprint="sod123" pcbX={-7.5} pcbY={-19.0} pcbRotation={15.0} layer="bottom" connections={{
+        pin1: "net.N2",
+        pin2: "net.N7",
     }}/>
-    <chip name="U1" manufacturerPartNumber="QRE1113:1" footprint={U1_FOOTPRINT} schPinArrangement={{
-        topSide: {
-            direction: "left-to-right",
-            pins: [1, 3],
-        },
-        bottomSide: {
-            direction: "left-to-right",
-            pins: [2, 4],
-        },
-    }} pcbY={-0.635} pcbRotation={180} schPinStyle={{
-        pin1: {
-            rightMargin: 0.4,
-        },
-        pin2: {
-            rightMargin: 0.4,
-        },
-    }} schX={-3} schY={-1.3} connections={{
-        pin1: sel.R1.pin1,
-        pin2: sel.net.GND,
-        pin3: sel.R2.pin1,
-        pin4: sel.net.GND,
+    <diode name="diode-2" footprint="sod323" pcbX={2.5} pcbY={14.0} pcbRotation={0.0} layer="bottom" connections={{
+        pin1: "net.N2",
+        pin2: "net.N7",
     }}/>
-    <schematictext text="OUT" color="gray" fontSize={0.2} schX={-2} schY={0.2}/>
-    <hole diameter="3.32mm" pcbY={4.445}/>
+    <transistor name="transistor-1" footprint="SOT-223" pcbX={-9.5} pcbY={-17.0} pcbRotation={0.0} layer="top" connections={{
+        pin1: "net.N3",
+        pin3: "net.N9",
+        pin2: "net.N15",
+    }} type="bjt"/>
+    <transistor name="transistor-2" footprint="SOT-223" pcbX={4.5} pcbY={3.0} pcbRotation={0.0} layer="bottom" connections={{
+        pin2: "net.N3",
+        pin3: "net.N11",
+        pin1: "net.N15",
+    }} type="npn"/>
+    <transistor name="transistor-3" footprint="SOT-23" pcbX={2.5} pcbY={-1.0} pcbRotation={0.0} layer="top" connections={{
+        pin2: "net.N1",
+        pin1: "net.N10",
+        pin3: "net.N18",
+    }} type="npn"/>
+    <chip name="chip-1" footprint="pinrow8" pcbX={2.5} pcbY={-11.0} pcbRotation={50.0} layer="bottom" connections={{
+        pin6: "net.N1",
+        pin1: "net.N7",
+        pin4: "net.N11",
+        pin3: "net.N13",
+        pin8: "net.N13",
+        pin2: "net.N14",
+        pin5: "net.N14",
+        pin7: "net.N15",
+    }} manufacturerPartNumber="GENERIC"/>
+    <chip name="chip-2" footprint="soic8" pcbX={-9.5} pcbY={9.0} pcbRotation={0.0} layer="bottom" connections={{
+        pin4: "net.N2",
+        pin2: "net.N4",
+        pin1: "net.N10",
+        pin5: "net.N11",
+        pin6: "net.N12",
+        pin3: "net.N13",
+        pin7: "net.N14",
+        pin8: "net.N18",
+    }} manufacturerPartNumber="GENERIC"/>
+    <pinheader name="pinhead-1" footprint="pinrow4" pcbX={-5.5} pcbY={15.0} pcbRotation={0.0} layer="top" connections={{
+        pin1: "net.N10",
+        pin4: "net.N12",
+        pin2: "net.N17",
+        pin3: "net.N17",
+    }} pinCount={4} pitch="2.54mm"/>
   </board>);
