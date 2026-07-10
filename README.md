@@ -16,6 +16,14 @@ Refresh the saved SRJs from the local TSX sources with:
 bun run collect
 ```
 
+Generate the root SRJ export index with:
+
+```sh
+bun run generate:index
+```
+
+It writes only `index.js`, which exports each local SRJ by its circuit name.
+
 Preview the saved SRJs in Cosmos with:
 
 ```sh

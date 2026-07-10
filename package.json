@@ -2,7 +2,13 @@
   "name": "@tsci/0hmX.45-degree-trace-srj23",
   "version": "1.0.0",
   "description": "A tscircuit component package",
-  "main": "index.tsx",
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "files": [
+    "circuits/*.circuit.srj.json",
+    "index.js"
+  ],
   "keywords": [
     "tscircuit",
     "circuit",
@@ -15,6 +21,7 @@
     "snapshot": "tsci snapshot",
     "snapshot:update": "tsci snapshot --update",
     "collect": "bun scripts/collect-45-degree-traces.tsx",
+    "generate:index": "bun scripts/export-srjs.ts",
     "renumber": "bun scripts/renumber-circuits.ts",
     "cosmos": "cosmos",
     "start": "tsci dev",

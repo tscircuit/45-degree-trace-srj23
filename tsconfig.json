@@ -22,12 +22,16 @@
     ]
   },
   "include": [
-    "**/*.ts",
-    "**/*.tsx"
+    "fixtures/**/*.ts",
+    "fixtures/**/*.tsx",
+    "lib/**/*.ts",
+    "scripts/**/*.ts",
+    "scripts/**/*.tsx"
   ],
   "exclude": [
     "node_modules",
     "dist",
-    ".claude"
+    ".claude",
+    "circuits"
   ]
 }
