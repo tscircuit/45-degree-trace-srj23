@@ -28,6 +28,8 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
+    "@tsci/imrishabh18.TB6612FNG": "^0.1.0",
+    "@tsci/seveibar.smd-usb-c": "^0.0.2",
     "@tscircuit/capacity-autorouter": "^0.0.667",
     "@types/node": "^22.20.1",
     "@types/react": "^19.2.17",

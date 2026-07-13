@@ -5,6 +5,8 @@
     "": {
       "name": "@tsci/0hmX.45-degree-trace-srj23",
       "devDependencies": {
+        "@tsci/imrishabh18.TB6612FNG": "^0.1.0",
+        "@tsci/seveibar.smd-usb-c": "^0.0.2",
         "@tscircuit/capacity-autorouter": "^0.0.667",
         "@types/node": "^22.20.1",
         "@types/react": "^19.2.17",
@@ -265,6 +267,10 @@
     "@skidding/launch-editor": ["@skidding/launch-editor@2.13.2", "", { "dependencies": { "shell-quote": "^1.8.3" } }, "sha512-BphfE/1Prmsjj5K7mZzKU5wHf360pu7CdylfR6UqRHrzw/qMgqnQA/0yTDHDe1VsPuGpQt2QeSbbu48WY4bj0g=="],
 
     "@thednp/dommatrix": ["@thednp/dommatrix@3.0.4", "", {}, "sha512-xpKtQZqFOuAPfQDbePIh9f48YKfmULV7z9C+anPBSHiOG4P+T3ct7Cx2AZOoUeXbxiDkz7SONANy1bB7p2uysg=="],
+
+    "@tsci/imrishabh18.TB6612FNG": ["@tsci/imrishabh18.TB6612FNG@0.1.0", "https://npm.tscircuit.com/package_files/download?package_name=imrishabh18%2Ftb6612fng&package_file_id=24200b53-55e5-4c94-800a-cf574105e7b0&package_release_version=0.1.0&file_path=dist%2Fpackage.tgz", {}, "sha512-+tRT5o0TVDY4z9soEyyYNFf3qAVqeQPK6ZAUsjDTEJQRj3+R95SPUlM8Lh6gwzpo2yfx+2kNQzRtml/U9l/+mg=="],
+
+    "@tsci/seveibar.smd-usb-c": ["@tsci/seveibar.smd-usb-c@0.0.2", "https://npm.tscircuit.com/package_files/download?package_name=seveibar%2Fsmd-usb-c&package_file_id=366110d7-1ec3-46e1-9764-6e3852282173&package_release_version=0.0.2&file_path=dist%2Fpackage.tgz", {}, "sha512-QYRnUB5inPf+nnAkxRdfS+h40b5WTDBc4LCzociXcmqbvibTHqsduVcpi6XT3bufjSWaHvom88f8LwAo+bDq7Q=="],
 
     "@tscircuit/alphabet": ["@tscircuit/alphabet@0.0.25", "", { "peerDependencies": { "typescript": "^5.0.0" } }, "sha512-PWLjptI6AlLEtF/wjN1N8uC+n3G7vtg0j3xKE1fgWHDhahtnlQRqHDrtPSLlkIR9aJjRfjplzLuaUEaCRvJmZA=="],
 
