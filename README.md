@@ -6,6 +6,7 @@ Each pair in [`circuits/`](circuits/) contains:
 
 - a local TSX circuit source with every original connection retained; and
 - a matching SRJ with every Pipeline-7-verified 45-degree trace baked in.
+  Each baked trace declares its already-connected point group in `connectsTo`.
   Connections without a qualifying 45-degree route remain unresolved. If all
   connections qualify, one is deliberately left unresolved so the sample
   remains a routing problem.

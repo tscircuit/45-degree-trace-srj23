@@ -841,6 +841,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_16",
+        "pcb_port_1"
       ]
     },
     {
@@ -883,6 +887,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_0",
+        "pcb_port_11"
       ]
     },
     {
@@ -925,6 +933,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_13",
+        "pcb_port_2"
       ]
     },
     {
@@ -953,6 +965,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_10",
+        "pcb_port_5"
       ]
     },
     {
@@ -981,6 +997,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_14",
+        "pcb_port_8"
       ]
     },
     {
@@ -1009,6 +1029,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_12",
+        "pcb_port_15"
       ]
     }
   ],

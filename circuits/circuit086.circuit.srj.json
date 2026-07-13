@@ -2531,6 +2531,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_50",
+        "pcb_port_2"
       ]
     },
     {
@@ -2566,6 +2570,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_29",
+        "pcb_port_12"
       ]
     },
     {
@@ -2594,6 +2602,10 @@
           "width": 0.1,
           "layer": "bottom"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_42",
+        "pcb_port_11"
       ]
     },
     {
@@ -2629,6 +2641,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_38",
+        "pcb_port_6"
       ]
     },
     {
@@ -2664,6 +2680,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_37",
+        "pcb_port_9"
       ]
     },
     {
@@ -2692,6 +2712,10 @@
           "width": 0.1,
           "layer": "bottom"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_53",
+        "pcb_port_10"
       ]
     },
     {
@@ -2734,6 +2758,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_26",
+        "pcb_port_14"
       ]
     },
     {
@@ -2762,6 +2790,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_27",
+        "pcb_port_47"
       ]
     },
     {
@@ -2790,6 +2822,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_28",
+        "pcb_port_25"
       ]
     },
     {
@@ -2832,6 +2868,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_54",
+        "pcb_port_30"
       ]
     },
     {
@@ -2867,6 +2907,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_39",
+        "pcb_port_56"
       ]
     }
   ],

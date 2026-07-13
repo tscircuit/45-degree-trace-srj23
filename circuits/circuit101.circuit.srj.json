@@ -2001,6 +2001,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_12",
+        "pcb_port_0"
       ]
     },
     {
@@ -2029,6 +2033,10 @@
           "width": 0.1,
           "layer": "bottom"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_20",
+        "pcb_port_18"
       ]
     }
   ],

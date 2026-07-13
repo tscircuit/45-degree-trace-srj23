@@ -1822,6 +1822,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_26",
+        "pcb_port_25"
       ]
     },
     {
@@ -1850,6 +1854,10 @@
           "width": 0.1,
           "layer": "bottom"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_5",
+        "pcb_port_1"
       ]
     },
     {
@@ -1922,6 +1930,10 @@
           "width": 0.1,
           "layer": "bottom"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_19",
+        "pcb_port_3"
       ]
     },
     {
@@ -1950,6 +1962,10 @@
           "width": 0.1,
           "layer": "bottom"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_30",
+        "pcb_port_2"
       ]
     },
     {
@@ -1978,6 +1994,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_9",
+        "pcb_port_23"
       ]
     },
     {
@@ -2006,6 +2026,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_18",
+        "pcb_port_10"
       ]
     },
     {
@@ -2034,6 +2058,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_20",
+        "pcb_port_8"
       ]
     },
     {
@@ -2062,6 +2090,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_35",
+        "pcb_port_33"
       ]
     },
     {
@@ -2090,6 +2122,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_42",
+        "pcb_port_41"
       ]
     },
     {
@@ -2118,6 +2154,10 @@
           "width": 0.1,
           "layer": "bottom"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_40",
+        "pcb_port_14"
       ]
     },
     {
@@ -2146,6 +2186,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_22",
+        "pcb_port_39"
       ]
     },
     {
@@ -2174,6 +2218,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_34",
+        "pcb_port_32"
       ]
     }
   ],

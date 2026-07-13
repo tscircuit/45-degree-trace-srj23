@@ -2650,6 +2650,10 @@
           "width": 0.1,
           "layer": "bottom"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_32",
+        "pcb_port_31"
       ]
     },
     {
@@ -2678,6 +2682,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_38",
+        "pcb_port_37"
       ]
     },
     {
@@ -2706,6 +2714,10 @@
           "width": 0.1,
           "layer": "bottom"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_13",
+        "pcb_port_5"
       ]
     },
     {
@@ -2734,6 +2746,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_43",
+        "pcb_port_8"
       ]
     },
     {
@@ -2762,6 +2778,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_9",
+        "pcb_port_21"
       ]
     },
     {
@@ -2790,6 +2810,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_25",
+        "pcb_port_26"
       ]
     },
     {
@@ -2832,6 +2856,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_46",
+        "pcb_port_48"
       ]
     },
     {
@@ -2860,6 +2888,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_55",
+        "pcb_port_17"
       ]
     },
     {
@@ -2888,6 +2920,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_50",
+        "pcb_port_16"
       ]
     },
     {
@@ -2923,6 +2959,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_49",
+        "pcb_port_20"
       ]
     },
     {
@@ -2979,6 +3019,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_51",
+        "pcb_port_23"
       ]
     }
   ],

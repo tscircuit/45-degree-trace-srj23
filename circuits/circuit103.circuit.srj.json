@@ -833,6 +833,10 @@
           "width": 0.1,
           "layer": "bottom"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_13",
+        "pcb_port_0"
       ]
     },
     {
@@ -905,6 +909,10 @@
           "width": 0.1,
           "layer": "bottom"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_12",
+        "pcb_port_1"
       ]
     },
     {
@@ -977,6 +985,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_8",
+        "pcb_port_17"
       ]
     },
     {
@@ -1005,6 +1017,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_5",
+        "pcb_port_6"
       ]
     }
   ],
