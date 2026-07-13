@@ -1,9 +1,8 @@
 /** TB6612FNG motor driver board with dual 8-pin headers and bypass capacitors. */
 // @ts-expect-error
 import { TB6612FNG_C_8_EL as MotorDriver } from "@tsci/imrishabh18.TB6612FNG";
-import manaulEdits from "assets/manual-edits.json";
 export default () => {
-    return (<board routingDisabled width="25mm" height="25mm" autorouter="auto-cloud" manualEdits={manaulEdits}>
+    return (<board routingDisabled width="25mm" height="25mm" autorouter="auto-cloud">
       <MotorDriver name="M1"/>
       <pinheader name="JP1" pinCount={8} pcbX={-9} pcbRotation={90} schX={-4} footprint="pinrow8"/>
       <pinheader name="JP2" pinCount={8} pcbX={9} pcbRotation={90} schX={4} schRotation={180} footprint="pinrow8" facingDirection="left"/>
