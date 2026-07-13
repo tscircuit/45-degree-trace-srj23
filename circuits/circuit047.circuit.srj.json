@@ -743,6 +743,10 @@
       "type": "pcb_trace",
       "pcb_trace_id": "source_net_0_mst0_0",
       "connection_name": "source_net_0",
+      "connectsTo": [
+        "pcb_port_12",
+        "pcb_port_1"
+      ],
       "route": [
         {
           "route_type": "wire",
@@ -771,6 +775,10 @@
       "type": "pcb_trace",
       "pcb_trace_id": "source_net_1_mst0_0",
       "connection_name": "source_net_1",
+      "connectsTo": [
+        "pcb_port_7",
+        "pcb_port_8"
+      ],
       "route": [
         {
           "route_type": "wire",
