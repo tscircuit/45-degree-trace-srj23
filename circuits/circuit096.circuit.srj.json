@@ -602,6 +602,10 @@
       "type": "pcb_trace",
       "pcb_trace_id": "source_net_1_0",
       "connection_name": "source_net_1",
+      "connectsTo": [
+        "pcb_port_3",
+        "pcb_port_6"
+      ],
       "route": [
         {
           "route_type": "wire",
@@ -630,6 +634,10 @@
       "type": "pcb_trace",
       "pcb_trace_id": "source_net_2_mst0_0",
       "connection_name": "source_net_2",
+      "connectsTo": [
+        "pcb_port_7",
+        "pcb_port_8"
+      ],
       "route": [
         {
           "route_type": "wire",

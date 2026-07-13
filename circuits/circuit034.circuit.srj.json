@@ -1620,6 +1620,10 @@
       "type": "pcb_trace",
       "pcb_trace_id": "source_net_1_mst0_0",
       "connection_name": "source_net_1",
+      "connectsTo": [
+        "pcb_port_26",
+        "pcb_port_25"
+      ],
       "route": [
         {
           "route_type": "wire",
@@ -1648,6 +1652,10 @@
       "type": "pcb_trace",
       "pcb_trace_id": "source_net_3_mst0_0",
       "connection_name": "source_net_3",
+      "connectsTo": [
+        "pcb_port_8",
+        "pcb_port_7"
+      ],
       "route": [
         {
           "route_type": "wire",
@@ -1676,6 +1684,10 @@
       "type": "pcb_trace",
       "pcb_trace_id": "source_net_6_mst0_0",
       "connection_name": "source_net_6",
+      "connectsTo": [
+        "pcb_port_12",
+        "pcb_port_32"
+      ],
       "route": [
         {
           "route_type": "wire",

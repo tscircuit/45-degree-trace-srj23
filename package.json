@@ -28,7 +28,7 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "@tscircuit/capacity-autorouter": "^0.0.655",
+    "@tscircuit/capacity-autorouter": "^0.0.667",
     "@types/node": "^22.20.1",
     "@types/react": "^19.2.17",
     "graphics-debug": "^0.0.94",
