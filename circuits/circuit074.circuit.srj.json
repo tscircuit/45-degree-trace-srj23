@@ -2857,6 +2857,10 @@
           "width": 0.1,
           "layer": "bottom"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_51",
+        "pcb_port_3"
       ]
     },
     {
@@ -2885,6 +2889,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_21",
+        "pcb_port_22"
       ]
     },
     {
@@ -2964,6 +2972,10 @@
           "width": 0.1,
           "layer": "bottom"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_8",
+        "pcb_port_36"
       ]
     },
     {
@@ -3006,6 +3018,10 @@
           "width": 0.1,
           "layer": "bottom"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_33",
+        "pcb_port_39"
       ]
     },
     {
@@ -3048,6 +3064,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_7",
+        "pcb_port_14"
       ]
     },
     {
@@ -3090,6 +3110,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_59",
+        "pcb_port_61"
       ]
     },
     {
@@ -3162,6 +3186,10 @@
           "width": 0.1,
           "layer": "bottom"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_46",
+        "pcb_port_30"
       ]
     },
     {
@@ -3204,6 +3232,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_57",
+        "pcb_port_55"
       ]
     },
     {
@@ -3232,6 +3264,10 @@
           "width": 0.1,
           "layer": "bottom"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_34",
+        "pcb_port_31"
       ]
     },
     {
@@ -3267,6 +3303,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_52",
+        "pcb_port_50"
       ]
     },
     {
@@ -3309,6 +3349,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_45",
+        "pcb_port_43"
       ]
     }
   ],

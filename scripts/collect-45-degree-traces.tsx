@@ -5,6 +5,7 @@ import { AutoroutingPipelineSolver } from "@tscircuit/capacity-autorouter"
 import { RootCircuit } from "@tscircuit/core"
 import type { SimpleRouteJson, SimplifiedPcbTrace } from "@tscircuit/core"
 import { getSimpleRouteJsonFromCircuitJson } from "tscircuit"
+import { addTraceConnectivityMetadata } from "../lib/add-trace-connectivity-metadata"
 
 type CircuitModule = { default: () => React.JSX.Element }
 
@@ -120,7 +121,10 @@ const collectCircuit = async (
     .map((connection) => connection.name)
   const selectedSrj: SimpleRouteJson = {
     ...originalSrj,
-    traces: bakedTraces,
+    traces: addTraceConnectivityMetadata(
+      bakedTraces,
+      originalSrj.connections,
+    ),
   }
   await writeFile(
     path.join(circuitsDirectory, `${baseName}.circuit.srj.json`),

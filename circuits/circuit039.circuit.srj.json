@@ -1884,6 +1884,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_18",
+        "pcb_port_20"
       ]
     },
     {
@@ -1956,6 +1960,10 @@
           "width": 0.1,
           "layer": "bottom"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_9",
+        "pcb_port_12"
       ]
     },
     {
@@ -2012,6 +2020,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_36",
+        "pcb_port_31"
       ]
     },
     {
@@ -2054,6 +2066,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_33",
+        "pcb_port_30"
       ]
     }
   ],

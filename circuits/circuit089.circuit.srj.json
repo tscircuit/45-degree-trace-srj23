@@ -2212,6 +2212,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_35",
+        "pcb_port_36"
       ]
     },
     {
@@ -2240,6 +2244,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_3",
+        "pcb_port_41"
       ]
     },
     {
@@ -2282,6 +2290,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_2",
+        "pcb_port_4"
       ]
     },
     {
@@ -2310,6 +2322,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_10",
+        "pcb_port_14"
       ]
     },
     {
@@ -2338,6 +2354,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_23",
+        "pcb_port_20"
       ]
     },
     {
@@ -2373,6 +2393,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_45",
+        "pcb_port_8"
       ]
     },
     {
@@ -2401,6 +2425,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_29",
+        "pcb_port_30"
       ]
     },
     {
@@ -2429,6 +2457,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_46",
+        "pcb_port_12"
       ]
     },
     {
@@ -2457,6 +2489,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_25",
+        "pcb_port_15"
       ]
     },
     {
@@ -2485,6 +2521,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_48",
+        "pcb_port_16"
       ]
     },
     {
@@ -2527,6 +2567,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_49",
+        "pcb_port_51"
       ]
     }
   ],

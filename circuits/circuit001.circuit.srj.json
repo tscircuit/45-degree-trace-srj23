@@ -972,6 +972,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_18",
+        "pcb_port_22"
       ]
     },
     {
@@ -1000,6 +1004,10 @@
           "width": 0.1,
           "layer": "top"
         }
+      ],
+      "connectsTo": [
+        "pcb_port_23",
+        "pcb_port_16"
       ]
     }
   ],

@@ -21,6 +21,7 @@
     "snapshot": "tsci snapshot",
     "snapshot:update": "tsci snapshot --update",
     "collect": "bun scripts/collect-45-degree-traces.tsx",
+    "add:trace-metadata": "bun scripts/add-trace-connectivity-metadata.ts",
     "generate:index": "bun scripts/export-srjs.ts",
     "renumber": "bun scripts/renumber-circuits.ts",
     "cosmos": "cosmos",
