@@ -25,6 +25,7 @@
     "fixtures/**/*.ts",
     "fixtures/**/*.tsx",
     "lib/**/*.ts",
+    "lib/**/*.tsx",
     "scripts/**/*.ts",
     "scripts/**/*.tsx"
   ],
