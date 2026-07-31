@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "@tsci/0hmX.45-degree-trace-srj23",
+      "name": "@tsci/0hmX.partially-routed-srj23",
       "devDependencies": {
         "@tsci/imrishabh18.TB6612FNG": "^0.1.0",
         "@tsci/seveibar.smd-usb-c": "^0.0.2",
