@@ -1,7 +1,7 @@
 {
   "name": "@tsci/0hmX.partially-routed-srj23",
   "version": "1.0.0",
-  "description": "Partially routed SRJs with one solved trace removed",
+  "description": "Partially routed SRJs with up to ten longest traces removed",
   "type": "module",
   "main": "index.js",
   "exports": "./index.js",
