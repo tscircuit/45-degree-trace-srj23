@@ -82,8 +82,8 @@ export default () => (<board routingDisabled width="25.4mm" height="25.4mm">
     <silkscreentext text="Breakout" fontSize={2} layer="bottom" pcbY={2}/>
     <schematictext text="Works with ID-20LA, ID-12LA, ID-2LA" color="gray" fontSize={0.2} schY={1.8}/>
     <schematictext text="VCC is 2.8 to 5V" color="gray" fontSize={0.2} schY={1.55}/>
-    <hole diameter="3.302mm" pcbX={8.89} pcbY={-12.7}/>
-    <hole diameter="3.302mm" pcbX={-8.89} pcbY={-12.7}/>
-    <hole diameter="3.302mm" pcbX={8.89} pcbY={12.7}/>
-    <hole diameter="3.302mm" pcbX={-8.89} pcbY={12.7}/>
+    <hole diameter="3.302mm" pcbX={8.89} pcbY={-10.5}/>
+    <hole diameter="3.302mm" pcbX={-8.89} pcbY={-10.5}/>
+    <hole diameter="3.302mm" pcbX={8.89} pcbY={10.5}/>
+    <hole diameter="3.302mm" pcbX={-8.89} pcbY={10.5}/>
   </board>);

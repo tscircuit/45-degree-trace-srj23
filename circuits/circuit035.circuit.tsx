@@ -58,7 +58,7 @@ export default () => (<board routingDisabled width="42.00mm" height="24.00mm">
         pin1: "net.N13",
         pin4: "net.N14",
     }} pinCount={6} pitch="2.54mm"/>
-    <pinheader name="pinhead-2" footprint="pinrow6" pcbX={-14.0} pcbY={-3.0} pcbRotation={0.0} layer="top" connections={{
+    <pinheader name="pinhead-2" footprint="pinrow6" pcbX={-13.0} pcbY={-3.0} pcbRotation={0.0} layer="top" connections={{
         pin5: "net.N1",
         pin3: "net.N3",
         pin4: "net.N6",

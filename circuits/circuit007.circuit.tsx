@@ -30,7 +30,7 @@ export default () => (<board routingDisabled width="20.32mm" height="20.32mm">
         pin2: sel.D1.pin1,
     }}/>
 
-    <led name="D1" color="red" footprint="0603" pcbX={9.53} pcbY={-2.54} connections={{
+    <led name="D1" color="red" footprint="0603" pcbX={8.5} pcbY={-2.54} connections={{
         pin1: sel.R2.pin2,
         pin2: sel.net.GND,
     }}/>

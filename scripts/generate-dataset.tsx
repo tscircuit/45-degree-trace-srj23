@@ -104,9 +104,24 @@ const generateSample = async (fileName: string): Promise<void> => {
 }
 
 const main = async (): Promise<void> => {
+  const requestedFileNames = new Set(process.argv.slice(2))
   const circuitFileNames = (await readdir(circuitsDirectory))
     .filter((fileName) => fileName.endsWith(".circuit.tsx"))
+    .filter(
+      (fileName) =>
+        requestedFileNames.size === 0 || requestedFileNames.has(fileName),
+    )
     .sort()
+
+  const missingFileNames = [...requestedFileNames].filter(
+    (fileName) => !circuitFileNames.includes(fileName),
+  )
+  if (missingFileNames.length > 0) {
+    throw new Error(
+      `unknown circuit file(s): ${missingFileNames.join(", ")}`,
+    )
+  }
+
   let generatedCount = 0
 
   for (const fileName of circuitFileNames) {

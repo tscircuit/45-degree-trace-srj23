@@ -54,7 +54,7 @@ export default () => (<board routingDisabled width="42.00mm" height="42.00mm">
         pin1: "net.N12",
         pin3: "net.N13",
     }} type="pnp"/>
-    <chip name="chip-1" footprint="dip8" pcbX={-18.0} pcbY={-14.0} pcbRotation={0.0} layer="top" connections={{
+    <chip name="chip-1" footprint="dip8" pcbX={-16.0} pcbY={-14.0} pcbRotation={0.0} layer="top" connections={{
         pin8: "net.N1",
         pin5: "net.N1",
         pin2: "net.N3",
@@ -76,7 +76,7 @@ export default () => (<board routingDisabled width="42.00mm" height="42.00mm">
         pin2: "net.N3",
         pin1: "net.N15",
     }} pinCount={2} pitch="2.54mm"/>
-    <pinheader name="pinhead-3" footprint="pinrow6" pcbX={16.0} pcbY={-10.0} pcbRotation={0.0} layer="top" connections={{
+    <pinheader name="pinhead-3" footprint="pinrow6" pcbX={13.0} pcbY={-10.0} pcbRotation={0.0} layer="top" connections={{
         pin4: "net.N3",
         pin5: "net.N7",
         pin2: "net.N15",
@@ -84,7 +84,7 @@ export default () => (<board routingDisabled width="42.00mm" height="42.00mm">
         pin3: "net.N18",
         pin1: "net.N19",
     }} pinCount={6} pitch="2.54mm"/>
-    <pinheader name="pinhead-4" footprint="pinrow6" pcbX={18.0} pcbY={18.0} pcbRotation={0.0} layer="top" connections={{
+    <pinheader name="pinhead-4" footprint="pinrow6" pcbX={13.0} pcbY={18.0} pcbRotation={0.0} layer="top" connections={{
         pin2: "net.N6",
         pin5: "net.N6",
         pin3: "net.N6",

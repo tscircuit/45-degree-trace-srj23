@@ -76,7 +76,7 @@ export default () => (<board routingDisabled width="40.00mm" height="40.00mm">
         pin3: "net.N15",
         pin4: "net.N16",
     }} manufacturerPartNumber="GENERIC"/>
-    <chip name="chip-4" footprint="soic8" pcbX={-17.0} pcbY={-9.0} pcbRotation={15.0} layer="top" connections={{
+    <chip name="chip-4" footprint="soic8" pcbX={-16.0} pcbY={-9.0} pcbRotation={15.0} layer="top" connections={{
         pin6: "net.N1",
         pin2: "net.N1",
         pin8: "net.N2",
