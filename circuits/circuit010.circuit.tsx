@@ -25,7 +25,7 @@ export default () => (<board routingDisabled width="32mm" height="20mm">
         pin4: sel.net().SCL,
     }}/>
 
-    <pinheader name="J3" pinCount={4} pitch="2.54mm" pcbX={0} pcbY={-6} pcbRotation={90} connections={{
+    <pinheader name="J3" pinCount={4} pitch="2.54mm" pcbX={0} pcbY={-5} pcbRotation={90} connections={{
         pin1: sel.net().VCC,
         pin2: sel.net.GND,
         pin3: sel.net().SDA,
