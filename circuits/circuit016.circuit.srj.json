@@ -32,6 +32,9 @@
         "pcb_port_3",
         "pcb_smtpad_9",
         "pcb_port_7"
+      ],
+      "zLayers": [
+        1
       ]
     },
     {
@@ -52,6 +55,9 @@
         "source_port_1",
         "pcb_smtpad_1",
         "pcb_port_1"
+      ],
+      "zLayers": [
+        1
       ]
     },
     {
@@ -72,6 +78,9 @@
         "source_port_0",
         "pcb_smtpad_2",
         "pcb_port_0"
+      ],
+      "zLayers": [
+        1
       ]
     },
     {
@@ -100,6 +109,9 @@
         "pcb_port_3",
         "pcb_smtpad_9",
         "pcb_port_7"
+      ],
+      "zLayers": [
+        0
       ]
     },
     {
@@ -120,6 +132,9 @@
         "source_port_4",
         "pcb_smtpad_4",
         "pcb_port_4"
+      ],
+      "zLayers": [
+        0
       ]
     },
     {
@@ -144,6 +159,9 @@
         "pcb_port_5",
         "pcb_smtpad_7",
         "pcb_port_8"
+      ],
+      "zLayers": [
+        0
       ]
     },
     {
@@ -164,6 +182,9 @@
         "source_port_6",
         "pcb_smtpad_6",
         "pcb_port_6"
+      ],
+      "zLayers": [
+        0
       ]
     },
     {
@@ -188,6 +209,9 @@
         "pcb_port_5",
         "pcb_smtpad_7",
         "pcb_port_8"
+      ],
+      "zLayers": [
+        0
       ]
     },
     {
@@ -208,6 +232,9 @@
         "source_port_10",
         "pcb_smtpad_8",
         "pcb_port_10"
+      ],
+      "zLayers": [
+        0
       ]
     },
     {
@@ -236,6 +263,9 @@
         "pcb_port_3",
         "pcb_smtpad_9",
         "pcb_port_7"
+      ],
+      "zLayers": [
+        0
       ]
     },
     {
@@ -256,14 +286,15 @@
         "source_port_9",
         "pcb_smtpad_10",
         "pcb_port_9"
+      ],
+      "zLayers": [
+        0
       ]
     },
     {
       "type": "rect",
       "layers": [
         "top",
-        "inner1",
-        "inner2",
         "bottom"
       ],
       "center": {
@@ -272,7 +303,11 @@
       },
       "width": 3.302,
       "height": 3.302,
-      "connectedTo": []
+      "connectedTo": [],
+      "zLayers": [
+        0,
+        1
+      ]
     }
   ],
   "connections": [
@@ -358,75 +393,6 @@
   "traces": [
     {
       "type": "pcb_trace",
-      "pcb_trace_id": "source_trace_0_0",
-      "connection_name": "source_trace_0",
-      "connectsTo": [
-        "pcb_port_2",
-        "pcb_port_3"
-      ],
-      "route": [
-        {
-          "route_type": "wire",
-          "x": -2.5400000000000005,
-          "y": -5.97,
-          "width": 0.1,
-          "layer": "bottom"
-        },
-        {
-          "route_type": "wire",
-          "x": -2.5400000000000005,
-          "y": -2.837999999999999,
-          "width": 0.1,
-          "layer": "bottom"
-        },
-        {
-          "route_type": "wire",
-          "x": -2.6232123738726933,
-          "y": -2.7547876261273063,
-          "width": 0.1,
-          "layer": "bottom"
-        },
-        {
-          "route_type": "wire",
-          "x": -2.635,
-          "y": -2.743,
-          "width": 0.1,
-          "layer": "bottom"
-        },
-        {
-          "route_type": "via",
-          "x": -2.635,
-          "y": -2.743,
-          "from_layer": "bottom",
-          "to_layer": "top",
-          "via_diameter": 0.3,
-          "via_hole_diameter": 0.2
-        },
-        {
-          "route_type": "wire",
-          "x": -2.635,
-          "y": -2.743,
-          "width": 0.1,
-          "layer": "top"
-        },
-        {
-          "route_type": "wire",
-          "x": -2.635,
-          "y": 5,
-          "width": 0.1,
-          "layer": "top"
-        },
-        {
-          "route_type": "wire",
-          "x": -1.2699999999999998,
-          "y": 6.365,
-          "width": 0.1,
-          "layer": "top"
-        }
-      ]
-    },
-    {
-      "type": "pcb_trace",
       "pcb_trace_id": "source_trace_1_0",
       "connection_name": "source_trace_1",
       "connectsTo": [
@@ -473,8 +439,8 @@
     },
     {
       "type": "pcb_trace",
-      "pcb_trace_id": "source_trace_2_0",
-      "connection_name": "source_trace_2",
+      "pcb_trace_id": "source_trace_0__source_trace_2_mst0_0",
+      "connection_name": "source_trace_0",
       "connectsTo": [
         "pcb_port_7",
         "pcb_port_3"

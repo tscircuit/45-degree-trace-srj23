@@ -30,6 +30,9 @@
         "pcb_port_0",
         "pcb_smtpad_0",
         "pcb_port_3"
+      ],
+      "zLayers": [
+        0
       ]
     },
     {
@@ -64,6 +67,9 @@
         "pcb_port_5",
         "pcb_smtpad_4",
         "pcb_port_7"
+      ],
+      "zLayers": [
+        0
       ]
     },
     {
@@ -98,6 +104,9 @@
         "pcb_port_5",
         "pcb_smtpad_4",
         "pcb_port_7"
+      ],
+      "zLayers": [
+        0
       ]
     },
     {
@@ -128,6 +137,9 @@
         "pcb_port_6",
         "pcb_smtpad_7",
         "pcb_port_10"
+      ],
+      "zLayers": [
+        0
       ]
     },
     {
@@ -162,6 +174,9 @@
         "pcb_port_5",
         "pcb_smtpad_4",
         "pcb_port_7"
+      ],
+      "zLayers": [
+        0
       ]
     },
     {
@@ -187,6 +202,9 @@
         "pcb_port_8",
         "pcb_smtpad_6",
         "pcb_port_9"
+      ],
+      "zLayers": [
+        0
       ]
     },
     {
@@ -212,6 +230,9 @@
         "pcb_port_8",
         "pcb_smtpad_6",
         "pcb_port_9"
+      ],
+      "zLayers": [
+        0
       ]
     },
     {
@@ -242,6 +263,9 @@
         "pcb_port_6",
         "pcb_smtpad_7",
         "pcb_port_10"
+      ],
+      "zLayers": [
+        0
       ]
     },
     {
@@ -249,8 +273,6 @@
       "type": "rect",
       "layers": [
         "top",
-        "inner1",
-        "inner2",
         "bottom"
       ],
       "center": {
@@ -271,6 +293,10 @@
         "pcb_port_0",
         "pcb_smtpad_0",
         "pcb_port_3"
+      ],
+      "zLayers": [
+        0,
+        1
       ]
     },
     {
@@ -278,8 +304,6 @@
       "type": "oval",
       "layers": [
         "top",
-        "inner1",
-        "inner2",
         "bottom"
       ],
       "center": {
@@ -308,6 +332,10 @@
         "pcb_port_5",
         "pcb_smtpad_4",
         "pcb_port_7"
+      ],
+      "zLayers": [
+        0,
+        1
       ]
     },
     {
@@ -315,8 +343,6 @@
       "type": "oval",
       "layers": [
         "top",
-        "inner1",
-        "inner2",
         "bottom"
       ],
       "center": {
@@ -341,6 +367,10 @@
         "pcb_port_6",
         "pcb_smtpad_7",
         "pcb_port_10"
+      ],
+      "zLayers": [
+        0,
+        1
       ]
     }
   ],
@@ -477,45 +507,107 @@
   "traces": [
     {
       "type": "pcb_trace",
-      "pcb_trace_id": "source_net_0_0",
-      "connection_name": "source_net_0",
+      "pcb_trace_id": "source_net_2_mst0_0",
+      "connection_name": "source_net_2",
       "connectsTo": [
-        "pcb_port_0",
-        "pcb_port_3"
+        "pcb_port_6",
+        "pcb_port_10"
+      ],
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 3.365,
+          "y": -4.06,
+          "width": 0.1,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 9.465,
+          "y": -4.06,
+          "width": 0.1,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 13.524999999999999,
+          "y": 0,
+          "width": 0.1,
+          "layer": "top"
+        }
+      ]
+    },
+    {
+      "type": "pcb_trace",
+      "pcb_trace_id": "source_net_2_mst1_0",
+      "connection_name": "source_net_2",
+      "connectsTo": [
+        "pcb_port_2",
+        "pcb_port_6"
       ],
       "route": [
         {
           "route_type": "wire",
           "x": -6.35,
-          "y": -2.54,
+          "y": 2.54,
+          "width": 0.1,
+          "layer": "bottom"
+        },
+        {
+          "route_type": "wire",
+          "x": -2.37432988736455,
+          "y": 2.54,
+          "width": 0.1,
+          "layer": "bottom"
+        },
+        {
+          "route_type": "wire",
+          "x": 3.270236323163596,
+          "y": -3.104566210528146,
+          "width": 0.1,
+          "layer": "bottom"
+        },
+        {
+          "route_type": "wire",
+          "x": 3.270236323163596,
+          "y": -3.1442363231635957,
+          "width": 0.1,
+          "layer": "bottom"
+        },
+        {
+          "route_type": "wire",
+          "x": 3.369,
+          "y": -3.243,
+          "width": 0.1,
+          "layer": "bottom"
+        },
+        {
+          "route_type": "via",
+          "x": 3.369,
+          "y": -3.243,
+          "from_layer": "bottom",
+          "to_layer": "top",
+          "via_diameter": 0.3,
+          "via_hole_diameter": 0.2
+        },
+        {
+          "route_type": "wire",
+          "x": 3.369,
+          "y": -3.243,
           "width": 0.1,
           "layer": "top"
         },
         {
           "route_type": "wire",
-          "x": -1.8796241457797382,
-          "y": 1.9303758542202614,
+          "x": 3.369,
+          "y": -4.055999999999999,
           "width": 0.1,
           "layer": "top"
         },
         {
           "route_type": "wire",
-          "x": -1.8796241457797382,
-          "y": 3.3582241356549964,
-          "width": 0.1,
-          "layer": "top"
-        },
-        {
-          "route_type": "wire",
-          "x": 1.013224135654997,
-          "y": 3.3582241356549964,
-          "width": 0.1,
-          "layer": "top"
-        },
-        {
-          "route_type": "wire",
-          "x": 1.715,
-          "y": 4.06,
+          "x": 3.365,
+          "y": -4.06,
           "width": 0.1,
           "layer": "top"
         }
@@ -555,31 +647,132 @@
     },
     {
       "type": "pcb_trace",
-      "pcb_trace_id": "source_net_2_mst0_0",
-      "connection_name": "source_net_2",
+      "pcb_trace_id": "source_net_1_mst1_0",
+      "connection_name": "source_net_1",
       "connectsTo": [
-        "pcb_port_6",
-        "pcb_port_10"
+        "pcb_port_5",
+        "pcb_port_7"
       ],
       "route": [
         {
           "route_type": "wire",
-          "x": 3.365,
-          "y": -4.06,
-          "width": 0.1,
-          "layer": "top"
-        },
-        {
-          "route_type": "wire",
-          "x": 9.465,
-          "y": -4.06,
-          "width": 0.1,
-          "layer": "top"
-        },
-        {
-          "route_type": "wire",
-          "x": 13.524999999999999,
+          "x": 8.065000000000001,
           "y": 0,
+          "width": 0.1,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 5.7749999999999995,
+          "y": 0,
+          "width": 0.1,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 1.715,
+          "y": -4.06,
+          "width": 0.1,
+          "layer": "top"
+        }
+      ]
+    },
+    {
+      "type": "pcb_trace",
+      "pcb_trace_id": "source_net_1_mst2_0",
+      "connection_name": "source_net_1",
+      "connectsTo": [
+        "pcb_port_1",
+        "pcb_port_5"
+      ],
+      "route": [
+        {
+          "route_type": "wire",
+          "x": -6.35,
+          "y": 0,
+          "width": 0.1,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": -2.29,
+          "y": -4.06,
+          "width": 0.1,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 1.715,
+          "y": -4.06,
+          "width": 0.1,
+          "layer": "top"
+        }
+      ]
+    },
+    {
+      "type": "pcb_trace",
+      "pcb_trace_id": "source_net_0_0",
+      "connection_name": "source_net_0",
+      "connectsTo": [
+        "pcb_port_0",
+        "pcb_port_3"
+      ],
+      "route": [
+        {
+          "route_type": "wire",
+          "x": -6.35,
+          "y": -2.54,
+          "width": 0.1,
+          "layer": "bottom"
+        },
+        {
+          "route_type": "wire",
+          "x": -6.35,
+          "y": -2.168999999999999,
+          "width": 0.1,
+          "layer": "bottom"
+        },
+        {
+          "route_type": "wire",
+          "x": -4.668037232436724,
+          "y": -0.48703723243672364,
+          "width": 0.1,
+          "layer": "bottom"
+        },
+        {
+          "route_type": "wire",
+          "x": -4.612,
+          "y": -0.431,
+          "width": 0.1,
+          "layer": "bottom"
+        },
+        {
+          "route_type": "via",
+          "x": -4.612,
+          "y": -0.431,
+          "from_layer": "bottom",
+          "to_layer": "top",
+          "via_diameter": 0.3,
+          "via_hole_diameter": 0.2
+        },
+        {
+          "route_type": "wire",
+          "x": -4.612,
+          "y": -0.431,
+          "width": 0.1,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": -2.776,
+          "y": -0.431,
+          "width": 0.1,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 1.715,
+          "y": 4.06,
           "width": 0.1,
           "layer": "top"
         }
