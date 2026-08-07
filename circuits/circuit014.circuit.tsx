@@ -23,7 +23,7 @@ export const J_FOOTPRINT = (<footprint>
 export default () => (<board routingDisabled width="25.4mm" height="25.4mm">
     <schematictext text="Accelerometer - ISM330DHCX" fontSize={0.4} color="brown" schY={4}/>
     <group>
-      <subcircuit name="ISM330DHCX">
+      <group name="ISM330DHCX">
         <group pcbFlex pcbFlexDirection="column" pcbFlexGap={0.3} pcbY={-0.3}>
           <ISM330DHCX name="U1" pcbRotation={180} schPinArrangement={{
         leftSide: {
@@ -72,13 +72,13 @@ export default () => (<board routingDisabled width="25.4mm" height="25.4mm">
         pin2: sel.net.V3_3,
     }}/>
         </group>
-      </subcircuit>
+      </group>
     </group>
 
     <schematictext text="Accelerometer Address Selection and" fontSize={0.4} color="brown" schY={4} schX={8}/>
     <schematictext text="Sensor Hub Jumpers" fontSize={0.4} color="brown" schY={3.5} schX={8}/>
     <group pcbPack pcbPackGap="0.6mm" pcbX={4} pcbY={4}>
-      <subcircuit name="ISM330DHCX_jumpers" schX={8}>
+      <group name="ISM330DHCX_jumpers" schX={8}>
         <solderjumper name="SJ1" layer="bottom" pinCount={3} footprint="solderjumper3_bridged12_pw0.6604_ph1.27_p1.0414" bridgedPins={[["1", "2"]]} schRotation={-90} connections={{
         pin2: sel.net().POCI_SAO,
     }}/>
@@ -90,7 +90,7 @@ export default () => (<board routingDisabled width="25.4mm" height="25.4mm">
         pin2: ".SJ1 > .pin3",
         pin1: sel.net.GND,
     }}/>
-        <subcircuit>
+        <group>
           <solderjumper name="SDX_JMP" layer="bottom" pinCount={2} footprint="solderjumper2_bridged12_pw0.6604_ph1.27_p1.0414" bridgedPins={[["1", "2"]]} schRotation={-90} connections={{
         pin1: sel.net().SDX,
         pin2: sel.net().GND,
@@ -100,12 +100,12 @@ export default () => (<board routingDisabled width="25.4mm" height="25.4mm">
         pin1: sel.net().SCX,
         pin2: sel.net().GND,
     }}/>
-        </subcircuit>
-      </subcircuit>
+        </group>
+      </group>
     </group>
     <schematictext text="Magnetometer - MMC5983MA" fontSize={0.4} color="brown" schY={4} schX={17}/>
     <group>
-      <subcircuit name="MMC5983MA_section" schX={17}>
+      <group name="MMC5983MA_section" schX={17}>
         <group pcbFlex pcbFlexDirection="column" pcbGap={0.3} pcbY={6}>
           <MMC5983MA_QFN16 name="U2" schPinArrangement={{
         leftSide: {
@@ -146,12 +146,12 @@ export default () => (<board routingDisabled width="25.4mm" height="25.4mm">
         pin2: sel.net.V3_3,
     }}/>
         </group>
-      </subcircuit>
+      </group>
     </group>
 
     <schematictext text="Connectors" fontSize={0.4} color="brown" schY={-6}/>
     <group schY={-8}>
-      <subcircuit>
+      <group>
         <group pcbFlex pcbFlexDirection="column" pcbFlexGap={21}>
           <pinheader name="JP1" pcbRotation={180} gender="female" footprint="pinrow6_p2.54_id1.016_od1.8796_doublesidedpinlabel_pinlabelorthogonal_pinlabeltextalignright_pinlabelverticallyinverted_nosquareplating" pinCount={6} schPinArrangement={{
         rightSide: {
@@ -160,7 +160,7 @@ export default () => (<board routingDisabled width="25.4mm" height="25.4mm">
         },
     }} connections={{
         pin1: sel.net().POCI_SAO,
-        pin2: sel.net().ISM_CS,
+        pin2: sel.net().ISM_CS_N,
         pin3: sel.net().SCL_SCK,
         pin4: sel.net().SDA_PICO,
         pin5: sel.net.V3_3,
@@ -175,7 +175,7 @@ export default () => (<board routingDisabled width="25.4mm" height="25.4mm">
         pin1: sel.net().ISM_INT1,
         pin2: sel.net().ISM_INT2,
         pin3: sel.net().MAG_INT,
-        pin4: sel.net().MAG_CS,
+        pin4: sel.net().MAG_CS_N,
         pin5: sel.net().SDX,
         pin6: sel.net().SCX,
     }}/>
@@ -204,12 +204,12 @@ export default () => (<board routingDisabled width="25.4mm" height="25.4mm">
         pin4: sel.net().SCL_SCK,
     }}/>
         </group>
-      </subcircuit>
+      </group>
     </group>
 
     <schematictext text="I2C and LED Jumpers" fontSize={0.4} color="brown" schY={-6} schX={9}/>
     <group schY={-10} schX={9}>
-      <subcircuit>
+      <group>
         <led name="D1" schRotation={-90} pcbRotation={90} footprint={D1_FOOTPRINT}/>
 
         <resistor footprint="0603" name="R4" pcbRotation={90} resistance="1k" schRotation={90} connections={{
@@ -238,7 +238,7 @@ export default () => (<board routingDisabled width="25.4mm" height="25.4mm">
         pin2: ".I2C_PU > .pin1",
     }}/>
         </group>
-      </subcircuit>
+      </group>
     </group>
     <hole diameter="3.32mm" pcbX={-10.16} pcbY={10.16}/>
     <hole diameter="3.32mm" pcbX={-10.16} pcbY={-10.16}/>

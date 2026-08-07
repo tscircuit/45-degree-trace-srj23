@@ -26,7 +26,7 @@ export default () => (<board routingDisabled width="15.24mm" height="20.32mm">
         },
     }} connections={{
         pin1: sel.net().DIR,
-        pin2: sel.net().AGND,
+        pin2: sel.net.GND,
         pin3: sel.net().VM,
         pin4: sel.net().GND,
         pin5: sel.net().OUT_A_POS,
