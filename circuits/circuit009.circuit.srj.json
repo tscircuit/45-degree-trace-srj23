@@ -1773,34 +1773,6 @@
       ]
     },
     {
-      "name": "source_net_6",
-      "nominalTraceWidth": 0.1,
-      "width": 0.1,
-      "pointsToConnect": [
-        {
-          "x": -2.2,
-          "y": -2,
-          "layer": "top",
-          "pointId": "pcb_port_6",
-          "pcb_port_id": "pcb_port_6"
-        }
-      ]
-    },
-    {
-      "name": "source_net_7",
-      "nominalTraceWidth": 0.1,
-      "width": 0.1,
-      "pointsToConnect": [
-        {
-          "x": -2.2,
-          "y": -2.8,
-          "layer": "top",
-          "pointId": "pcb_port_7",
-          "pcb_port_id": "pcb_port_7"
-        }
-      ]
-    },
-    {
       "name": "source_net_8",
       "nominalTraceWidth": 0.1,
       "width": 0.1,
