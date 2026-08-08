@@ -1,0 +1,61 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg"><rect width="100%" height="100%" fill="#ffffff"/><g><polyline data-points="-15.16,-7.62 15.16,-7.62 15.16,7.62 -15.16,7.62 -15.16,-7.62" data-type="line" data-label="" points="40,681.4775725593668 1160,681.4775725593668 1160,118.5224274406333 40,118.5224274406333 40,681.4775725593668" fill="none" stroke="rgba(255,0,0,0.25)" stroke-width="1px"/></g><g><polyline data-points="3.365,4.06 4.005,4.06" data-type="line" data-label="" points="724.3007915567282,250.02638522427443 747.9419525065963,250.02638522427443" fill="none" stroke="rgba(255,0,0,0.25)" stroke-width="3.6939313984168862"/></g><g><polyline data-points="4.005,4.06 8.065,0" data-type="line" data-label="" points="747.9419525065963,250.02638522427443 897.9155672823218,400" fill="none" stroke="rgba(255,0,0,0.25)" stroke-width="3.6939313984168862"/></g><g><polyline data-points="8.065000000000001,0 5.7749999999999995,0" data-type="line" data-label="" points="897.915567282322,400 813.3245382585751,400" fill="none" stroke="rgba(255,0,0,0.25)" stroke-width="3.6939313984168862"/></g><g><polyline data-points="5.7749999999999995,0 1.715,-4.06" data-type="line" data-label="" points="813.3245382585751,400 663.3509234828496,549.9736147757255" fill="none" stroke="rgba(255,0,0,0.25)" stroke-width="3.6939313984168862"/></g><g><polyline data-points="-6.35,0 -2.29,-4.06" data-type="line" data-label="" points="365.43535620052774,400 515.4089709762533,549.9736147757255" fill="none" stroke="rgba(255,0,0,0.25)" stroke-width="3.6939313984168862"/></g><g><polyline data-points="-2.29,-4.06 1.715,-4.06" data-type="line" data-label="" points="515.4089709762533,549.9736147757255 663.3509234828496,549.9736147757255" fill="none" stroke="rgba(255,0,0,0.25)" stroke-width="3.6939313984168862"/></g><g><polyline data-points="-6.35,-2.54 -6.35,-2.168999999999999" data-type="line" data-label="" points="365.43535620052774,493.8258575197889 365.43535620052774,480.12137203166225" fill="none" stroke="rgba(0,0,255,0.25)" stroke-width="3.6939313984168862" stroke-dasharray="0.2 0.2"/></g><g><polyline data-points="-6.35,-2.168999999999999 -4.668037232436724,-0.48703723243672364" data-type="line" data-label="" points="365.43535620052774,480.12137203166225 427.5659069812292,417.9908212509608" fill="none" stroke="rgba(0,0,255,0.25)" stroke-width="3.6939313984168862" stroke-dasharray="0.2 0.2"/></g><g><polyline data-points="-4.668037232436724,-0.48703723243672364 -4.612,-0.431" data-type="line" data-label="" points="427.5659069812292,417.9908212509608 429.6358839050132,415.9208443271768" fill="none" stroke="rgba(0,0,255,0.25)" stroke-width="3.6939313984168862" stroke-dasharray="0.2 0.2"/></g><g><polyline data-points="-4.612,-0.431 -2.776,-0.431" data-type="line" data-label="" points="429.6358839050132,415.9208443271768 497.45646437994725,415.9208443271768" fill="none" stroke="rgba(255,0,0,0.25)" stroke-width="3.6939313984168862"/></g><g><polyline data-points="-2.776,-0.431 1.715,4.06" data-type="line" data-label="" points="497.45646437994725,415.9208443271768 663.3509234828496,250.02638522427443" fill="none" stroke="rgba(255,0,0,0.25)" stroke-width="3.6939313984168862"/></g><g><polyline data-points="9.715,0 11.875,0" data-type="line" data-label="" points="958.8654353562005,400 1038.6543535620053,400" fill="none" stroke="rgba(255,0,0,0.25)" stroke-width="3.6939313984168862"/></g><g><rect data-type="rect" data-label="top
+source_net_0" data-x="1.715" data-y="4.06" x="648.5751978891819" y="232.4802110817942" width="29.551451187335147" height="35.09234828496042" fill="rgba(255,0,0,0.25)" stroke="black" stroke-width="0.027071428571428573"/></g><g><rect data-type="rect" data-label="top
+source_net_1" data-x="3.365" data-y="4.06" x="709.5250659630606" y="232.4802110817942" width="29.551451187335147" height="35.09234828496042" fill="rgba(255,0,0,0.25)" stroke="black" stroke-width="0.027071428571428573"/></g><g><rect data-type="rect" data-label="top
+source_net_1" data-x="1.715" data-y="-4.06" x="648.5751978891819" y="532.4274406332454" width="29.551451187335147" height="35.092348284960394" fill="rgba(255,0,0,0.25)" stroke="black" stroke-width="0.027071428571428573"/></g><g><rect data-type="rect" data-label="top
+source_net_2" data-x="3.365" data-y="-4.06" x="709.5250659630606" y="532.4274406332454" width="29.551451187335147" height="35.092348284960394" fill="rgba(255,0,0,0.25)" stroke="black" stroke-width="0.027071428571428573"/></g><g><rect data-type="rect" data-label="top
+source_net_1" data-x="8.065000000000001" data-y="0" x="883.1398416886543" y="382.4538258575198" width="29.551451187335147" height="35.092348284960394" fill="rgba(255,0,0,0.25)" stroke="black" stroke-width="0.027071428571428573"/></g><g><rect data-type="rect" data-label="top
+source_trace_9, source_trace_8" data-x="9.715" data-y="0" x="944.089709762533" y="382.4538258575198" width="29.551451187335033" height="35.092348284960394" fill="rgba(255,0,0,0.25)" stroke="black" stroke-width="0.027071428571428573"/></g><g><rect data-type="rect" data-label="top
+source_trace_9, source_trace_8" data-x="11.875" data-y="0" x="1023.8786279683378" y="382.4538258575198" width="29.551451187335033" height="35.092348284960394" fill="rgba(255,0,0,0.25)" stroke="black" stroke-width="0.027071428571428573"/></g><g><rect data-type="rect" data-label="top
+source_net_2" data-x="13.524999999999999" data-y="0" x="1084.828496042216" y="382.4538258575198" width="29.551451187335033" height="35.092348284960394" fill="rgba(255,0,0,0.25)" stroke="black" stroke-width="0.027071428571428573"/></g><g><rect data-type="rect" data-label="top
+source_net_0
+bottom
+source_net_0" data-x="-6.35" data-y="-2.54" x="337.7308707124011" y="466.1213720316622" width="55.40897097625327" height="55.40897097625333" fill="rgba(255,0,0,0.25)" stroke="black" stroke-width="0.027071428571428573"/></g><g><rect data-type="rect" data-label="top
+source_net_1
+bottom
+source_net_1" data-x="-6.35" data-y="0" x="337.7308707124011" y="372.29551451187336" width="55.40897097625327" height="55.40897097625327" fill="rgba(255,0,0,0.25)" stroke="black" stroke-width="0.027071428571428573"/></g><g><rect data-type="rect" data-label="top
+source_net_2
+bottom
+source_net_2" data-x="-6.35" data-y="2.54" x="337.7308707124011" y="278.4696569920844" width="55.40897097625327" height="55.40897097625333" fill="rgba(255,0,0,0.25)" stroke="black" stroke-width="0.027071428571428573"/></g><circle data-type="circle" data-label="" data-x="-4.612" data-y="-0.431" cx="429.6358839050132" cy="415.9208443271768" r="5.540897097625329" fill="rgba(0,0,255,0.25)" stroke="none" stroke-width="0.027071428571428573"/><g><circle data-type="point" data-label="source_trace_8 pcb_port_8" data-x="9.715" data-y="0" cx="958.8654353562005" cy="400" r="3" fill="black"/></g><g><circle data-type="point" data-label="source_trace_8 pcb_port_9" data-x="11.875" data-y="0" cx="1038.6543535620053" cy="400" r="3" fill="black"/></g><g><circle data-type="point" data-label="source_trace_9 pcb_port_9" data-x="11.875" data-y="0" cx="1038.6543535620053" cy="400" r="3" fill="black"/></g><g><circle data-type="point" data-label="source_trace_9 pcb_port_8" data-x="9.715" data-y="0" cx="958.8654353562005" cy="400" r="3" fill="black"/></g><g><circle data-type="point" data-label="source_net_0 pcb_port_0" data-x="-6.35" data-y="-2.54" cx="365.43535620052774" cy="493.8258575197889" r="3" fill="black"/></g><g><circle data-type="point" data-label="source_net_0 pcb_port_3" data-x="1.715" data-y="4.06" cx="663.3509234828496" cy="250.02638522427443" r="3" fill="black"/></g><g><circle data-type="point" data-label="source_net_1 pcb_port_1" data-x="-6.35" data-y="0" cx="365.43535620052774" cy="400" r="3" fill="black"/></g><g><circle data-type="point" data-label="source_net_1 pcb_port_4" data-x="3.365" data-y="4.06" cx="724.3007915567282" cy="250.02638522427443" r="3" fill="black"/></g><g><circle data-type="point" data-label="source_net_1 pcb_port_5" data-x="1.715" data-y="-4.06" cx="663.3509234828496" cy="549.9736147757255" r="3" fill="black"/></g><g><circle data-type="point" data-label="source_net_1 pcb_port_7" data-x="8.065000000000001" data-y="0" cx="897.915567282322" cy="400" r="3" fill="black"/></g><g><circle data-type="point" data-label="source_net_2 pcb_port_2" data-x="-6.35" data-y="2.54" cx="365.43535620052774" cy="306.1741424802111" r="3" fill="black"/></g><g><circle data-type="point" data-label="source_net_2 pcb_port_6" data-x="3.365" data-y="-4.06" cx="724.3007915567282" cy="549.9736147757255" r="3" fill="black"/></g><g><circle data-type="point" data-label="source_net_2 pcb_port_10" data-x="13.524999999999999" data-y="0" cx="1099.6042216358837" cy="400" r="3" fill="black"/></g><g id="crosshair" style="display: none"><line id="crosshair-h" y1="0" y2="800" stroke="#666" stroke-width="0.5"/><line id="crosshair-v" x1="0" x2="1200" stroke="#666" stroke-width="0.5"/><text id="coordinates" font-family="monospace" font-size="12" fill="#666"></text></g><script><![CDATA[
+              document.currentScript.parentElement.addEventListener('mousemove', (e) => {
+                const svg = e.currentTarget;
+                const rect = svg.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                const crosshair = svg.getElementById('crosshair');
+                const h = svg.getElementById('crosshair-h');
+                const v = svg.getElementById('crosshair-v');
+                const coords = svg.getElementById('coordinates');
+
+                crosshair.style.display = 'block';
+                h.setAttribute('x1', '0');
+                h.setAttribute('x2', '1200');
+                h.setAttribute('y1', y);
+                h.setAttribute('y2', y);
+                v.setAttribute('x1', x);
+                v.setAttribute('x2', x);
+                v.setAttribute('y1', '0');
+                v.setAttribute('y2', '800');
+
+                // Calculate real coordinates using inverse transformation
+                const matrix = {"a":36.93931398416886,"c":0,"e":600,"b":0,"d":-36.93931398416886,"f":400};
+                // Manually invert and apply the affine transform
+                // Since we only use translate and scale, we can directly compute:
+                // x' = (x - tx) / sx
+                // y' = (y - ty) / sy
+                const sx = matrix.a;
+                const sy = matrix.d;
+                const tx = matrix.e;
+                const ty = matrix.f;
+                const realPoint = {
+                  x: (x - tx) / sx,
+                  y: (y - ty) / sy // Flip y back since we used negative scale
+                }
+
+                coords.textContent = `(${realPoint.x.toFixed(2)}, ${realPoint.y.toFixed(2)})`;
+                coords.setAttribute('x', (x + 5).toString());
+                coords.setAttribute('y', (y - 5).toString());
+              });
+              document.currentScript.parentElement.addEventListener('mouseleave', () => {
+                document.currentScript.parentElement.getElementById('crosshair').style.display = 'none';
+              });
+            ]]></script></svg>
