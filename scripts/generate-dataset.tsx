@@ -40,6 +40,23 @@ const solve = (srj: SimpleRouteJson): SimpleRouteJson => {
   return solver.getOutputSimpleRouteJson() as unknown as SimpleRouteJson
 }
 
+const assertNoSinglePointConnections = (
+  srj: SimpleRouteJson,
+): void => {
+  const singlePointConnections = srj.connections.filter(
+    (connection) => connection.pointsToConnect.length === 1,
+  )
+
+  if (singlePointConnections.length === 0) return
+
+  const connectionNames = singlePointConnections
+    .map((connection) => connection.name)
+    .join(", ")
+  throw new Error(
+    `found ${singlePointConnections.length} single-point connection(s): ${connectionNames}`,
+  )
+}
+
 const getTraceLength = (trace: Trace): number => {
   let length = 0
 
@@ -89,6 +106,7 @@ const generateSample = async (fileName: string): Promise<void> => {
 
   try {
     const unsolvedSrj = await renderCircuitModule(modulePath)
+    assertNoSinglePointConnections(unsolvedSrj)
     const solvedSrj = solve(unsolvedSrj)
     const sample = removeLongestTraces(solvedSrj)
     await writeFile(outputPath, `${JSON.stringify(sample, null, 2)}\n`)

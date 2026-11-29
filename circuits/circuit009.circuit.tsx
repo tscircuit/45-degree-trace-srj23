@@ -80,6 +80,14 @@ export default () => (<board routingDisabled width="50mm" height="30mm">
     <netlabel net="ALERT" anchorSide="left" schX={-2.5} schY={-1} connection="U1.pin5"/>
     <netlabel net="ZCD" anchorSide="left" schX={-2.5} schY={-2} connection="U1.pin6"/>
 
-    <hole name="H1" diameter={6.35} pcbX={-20} pcbY={-6}/>
-    <hole name="H2" diameter={6.35} pcbX={20} pcbY={-6}/>
+    <pinheader name="H1" pinCount={1} pcbX={-20} pcbY={-6} footprint={<footprint>
+      <platedhole portHints={["pin1"]} holeDiameter="6.35mm" outerDiameter="7.35mm"/>
+    </footprint>} connections={{
+      pin1: sel.net().IP_PLUS,
+    }}/>
+    <pinheader name="H2" pinCount={1} pcbX={20} pcbY={-6} footprint={<footprint>
+      <platedhole portHints={["pin1"]} holeDiameter="6.35mm" outerDiameter="7.35mm"/>
+    </footprint>} connections={{
+      pin1: sel.net().IP_MINUS,
+    }}/>
   </board>);
