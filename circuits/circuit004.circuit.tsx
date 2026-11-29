@@ -65,6 +65,7 @@ export default () => (<board routingDisabled width="25.40mm" height="50.80mm">
     }} schX={8} schY={2.5} connections={{
         pin1: sel.net().MISO_6_SELECT,
         pin3: sel.net().SCL,
+        pin4: sel.net().SDA,
         pin5: sel.net().RST_BAR,
     }}/>
     <netlabel net="V3_3" anchorSide="bottom" schX={9.3} schY={3.1} connectsTo={sel.J6.pin2}/>
@@ -92,10 +93,12 @@ export default () => (<board routingDisabled width="25.40mm" height="50.80mm">
     <netlabel net="V3_3" anchorSide="bottom" schX={14} schY={4} connection="JP7.pin2"/>
 
     <resistor name="R1" resistance="2.2k" footprint="0603" pcbX={7.62} pcbY={20.32} pcbRotation={180} schRotation={90} schX={12.5} schY={2} connections={{
+        pin1: sel.net().SCL,
         pin2: sel.JP7.pin3,
     }}/>
 
     <resistor name="R7" resistance="2.2k" footprint="0603" pcbX={-7.62} pcbY={20.32} pcbRotation={0} schRotation={90} schX={15.5} schY={2} connections={{
+        pin1: sel.net().SDA,
         pin2: sel.JP7.pin1,
     }}/>
 
@@ -104,9 +107,18 @@ export default () => (<board routingDisabled width="25.40mm" height="50.80mm">
 
     <schematictext text="I2C Connections" fontSize={0.4} color="brown" schY={-2}/>
 
-    <SM04B_SRSS_TB_LF__SN name="J4" pcbX={8.89} pcbY={12.7} pcbRotation={90} schX={-1.5} schY={-5.5}/>
-    <SM04B_SRSS_TB_LF__SN name="J1" pcbX={-8.89} pcbY={12.7} pcbRotation={270} schX={1.5} schY={-5.5}/>
-    <PinHeader1x4 name="J2" pcbX={0} pcbY={22.86} pcbRotation={0} schX={4.5} schY={-5.5}/>
+    <SM04B_SRSS_TB_LF__SN name="J4" pcbX={8.89} pcbY={12.7} pcbRotation={90} schX={-1.5} schY={-5.5} connections={{
+        pin3: sel.net().SDA,
+        pin4: sel.net().SCL,
+    }}/>
+    <SM04B_SRSS_TB_LF__SN name="J1" pcbX={-8.89} pcbY={12.7} pcbRotation={270} schX={1.5} schY={-5.5} connections={{
+        pin3: sel.net().SDA,
+        pin4: sel.net().SCL,
+    }}/>
+    <PinHeader1x4 name="J2" pcbX={0} pcbY={22.86} pcbRotation={0} schX={4.5} schY={-5.5} connections={{
+        pin3: sel.net().SDA,
+        pin4: sel.net().SCL,
+    }}/>
     <netlabel net="SDA" connection="J4.pin3" anchorSide="right" schX={-2.8} schY={-5.4}/>
     <netlabel net="SCL" connection="J4.pin4" anchorSide="right" schX={-2.8} schY={-5.2}/>
     <netlabel net="SDA" connection="J1.pin3" anchorSide="right" schX={0.3} schY={-5.4}/>

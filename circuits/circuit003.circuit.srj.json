@@ -2107,20 +2107,6 @@
       ]
     },
     {
-      "name": "source_net_4",
-      "nominalTraceWidth": 0.1,
-      "width": 0.1,
-      "pointsToConnect": [
-        {
-          "x": 3.530092000000081,
-          "y": 8.255000000000027,
-          "layer": "top",
-          "pointId": "pcb_port_4",
-          "pcb_port_id": "pcb_port_4"
-        }
-      ]
-    },
-    {
       "name": "source_net_5",
       "nominalTraceWidth": 0.1,
       "width": 0.1,

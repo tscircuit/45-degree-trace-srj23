@@ -13,6 +13,15 @@ const circuitsDirectory = path.resolve("circuits")
 const maximumTracesToRemove = 10
 const minimumRemainingTraces = 5
 
+export const removeConnectionsWithoutPointPairs = (
+  srj: SimpleRouteJson,
+): SimpleRouteJson => ({
+  ...srj,
+  connections: srj.connections.filter(
+    (connection) => connection.pointsToConnect.length >= 2,
+  ),
+})
+
 const renderCircuitModule = async (
   modulePath: string,
 ): Promise<SimpleRouteJson> => {
@@ -88,7 +97,9 @@ const generateSample = async (fileName: string): Promise<void> => {
   )
 
   try {
-    const unsolvedSrj = await renderCircuitModule(modulePath)
+    const unsolvedSrj = removeConnectionsWithoutPointPairs(
+      await renderCircuitModule(modulePath),
+    )
     const solvedSrj = solve(unsolvedSrj)
     const sample = removeLongestTraces(solvedSrj)
     await writeFile(outputPath, `${JSON.stringify(sample, null, 2)}\n`)
@@ -136,4 +147,4 @@ const main = async (): Promise<void> => {
   console.log(`Generated ${generatedCount} partially routed sample(s).`)
 }
 
-void main()
+if (import.meta.main) void main()
